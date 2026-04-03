@@ -1,0 +1,52 @@
+.app {
+  font-family: Arial;
+}
+
+.navbar {
+  background: #0084ff;
+  color: white;
+  padding: 10px;
+}
+
+.container {
+  display: flex;
+  height: 90vh;
+}
+
+.sidebar {
+  width: 30%;
+  border-right: 1px solid #ccc;
+  padding: 10px;
+}
+
+.chat-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.chat-window {
+  width: 70%;
+  padding: 10px;
+}
+
+.messages {
+  height: 70%;
+  overflow-y: auto;
+}
+
+.message {
+  padding: 8px;
+  margin: 5px;
+  border-radius: 10px;
+  width: fit-content;
+}
+
+.message.me {
+  background: #0084ff;
+  color: white;
+  margin-left: auto;
+}
+
+.message.them {
+  background: #eee;
+}
